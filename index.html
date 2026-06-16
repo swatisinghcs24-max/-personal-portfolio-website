@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swati Singh | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    padding:40px 10%;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:3rem;
+}
+
+.hero-text h2{
+    color:#38bdf8;
+    margin:10px 0;
+}
+
+.hero-text p{
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+.btn:hover{
+    background:#0284c7;
+}
+
+.hero-image img{
+    width:280px;
+    height:280px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+}
+
+nav{
+    background:white;
+    text-align:center;
+    padding:15px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a{
+    text-decoration:none;
+    color:#0f172a;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0f172a;
+}
+
+.about p{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+.education-card,
+.cert-card{
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:#0284c7;
+    text-decoration:none;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-image img{
+    margin-bottom:20px;
+}
+
+.hero-text h1{
+    font-size:2rem;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+
+<div class="hero-text">
+<h1>Swati Singh</h1>
+<h2>B.Tech Student | Python Developer | Web Developer</h2>
+
+<p>
+Passionate about Python Development, Data Analysis,
+Web Development and creating innovative solutions.
+Skilled in Python, NumPy, Pandas, HTML, CSS, JavaScript,
+Git & GitHub.
+</p>
+
+<a href="Swati_resume.pdf" class="btn" download>
+Download Resume
+</a>
+</div>
+
+<div class="hero-image">
+<img src="profile.jpg" alt="Swati Singh">
+</div>
+
+</div>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#certifications">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+<h2>About Me</h2>
+
+<p>
+I am a dedicated and enthusiastic B.Tech student pursuing my degree from
+Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV). I have a strong interest in
+Python Development, Data Analysis, and Frontend Development.
+I enjoy building practical applications and continuously learning new technologies.
+</p>
+
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill-card">
+<h3>Frontend</h3>
+<p>HTML5, CSS3, JavaScript</p>
+</div>
+
+<div class="skill-card">
+<h3>Backend</h3>
+<p>Python</p>
+</div>
+
+<div class="skill-card">
+<h3>Data Analysis</h3>
+<p>NumPy, Pandas</p>
+</div>
+
+<div class="skill-card">
+<h3>Tools</h3>
+<p>Git, GitHub, Vercel</p>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>LUMINA</h3>
+<p>
+Interactive Space Education Platform that provides
+information about planets, galaxies, black holes,
+asteroids, and includes quizzes for learning.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Bank Management System</h3>
+<p>
+CLI-based banking application developed in Python
+for account creation, deposits, withdrawals,
+balance inquiry, and transaction management.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Bus Reservation System</h3>
+<p>
+Online bus booking platform with seat reservation,
+passenger management, and ticket booking features.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+
+<div class="education-card">
+<h3>Bachelor of Technology (B.Tech)</h3>
+<p>RGPV University (2024 - 2028)</p>
+</div>
+
+<div class="education-card">
+<h3>Senior Secondary (Class XII)</h3>
+<p>MPBSE Board (2023 - 2024)</p>
+</div>
+
+<div class="education-card">
+<h3>Higher Secondary (Class X)</h3>
+<p>MPBSE Board (2021 - 2022)</p>
+</div>
+
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+
+<div class="cert-card">
+Python Essentials 1 - Cisco Networking Academy
+</div>
+
+<div class="cert-card">
+C & C++ Essentials 1 - Cisco Networking Academy
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Me</h2>
+
+<p><strong>Email:</strong> swati21singh2005@gmail.com</p>
+
+<p><strong>Phone:</strong> +91 7648942531</p>
+
+<p>
+<strong>LinkedIn:</strong><br>
+<a href="https://linkedin.com/in/swati-singh-a557a6333" target="_blank">
+linkedin.com/in/swati-singh-a557a6333
+</a>
+</p>
+
+<p>
+<strong>GitHub:</strong><br>
+<a href="https://github.com/swatisinghcs24-max" target="_blank">
+github.com/swatisinghcs24-max
+</a>
+</p>
+
+<p><strong>Location:</strong> Jabalpur, Madhya Pradesh</p>
+
+</section>
+
+<footer>
+<p>© 2026 Swati Singh | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
